@@ -1,0 +1,81 @@
+/* Jetons de design — Tarot de Marseille.
+   Hérités de la direction « iOS pur » de Philonaut (tokens.css, 2026-09-17),
+   avec la palette retenue le 2026-12-17. Toute valeur de style passe par une
+   de ces variables. Sombre par défaut. Aucune ressource distante. */
+:root {
+  color-scheme: dark;
+
+  /* Polices fournies par iOS : aucune police embarquée. */
+  --font-article: Georgia, 'Times New Roman', serif;   /* titre d'une fiche */
+  --font-titre: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; /* titres d'écran */
+  --font-corps: Helvetica, Arial, sans-serif;          /* lecture */
+  --font-ui: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  /* Fonds : gris général pour l'app et les mineurs ; violet sombre pour les majeurs. */
+  --c-fond: #1c1c1e;
+  --c-fond-majeur: #2c2a4a;   /* palette : Space indigo */
+  --c-fond-2: #2c2c2e;        /* cartes, champs */
+  --c-fond-3: #48484a;        /* pastilles, segment choisi, non vu */
+  --c-trait: #48484a;
+
+  /* Texte. */
+  --c-texte: #f2f2f7;
+  --c-texte-2: #aeaeb2;
+  --c-texte-3: #8e8e93;
+  --c-texte-majeur: #d8d6e6;  /* corps sur fond majeur */
+
+  /* Accent de la palette. */
+  --c-mauve: #dabfff;         /* Mauve : titres et onglet actif */
+  --c-action: #907ad6;        /* Soft periwinkle : bouton principal */
+  --c-sur-action: #1c1c1e;    /* texte posé sur l'action (retenu : sombre) */
+  --c-grape: #4f518c;         /* Dusty grape : surfaces secondaires, majeurs */
+  --c-lac: #7fdeff;           /* Frozen lake : état « vu » */
+
+  /* États d'étude. La couleur ne porte jamais seule le sens : chaque état a un libellé. */
+  --c-etat-non-vu: var(--c-fond-3);
+  --c-etat-vu: var(--c-lac);
+  --c-etat-compris: var(--c-mauve);
+  --c-etat-maitrise: var(--c-action);
+
+  /* Révision : juste et faux, comme dans Philonaut. */
+  --c-juste: #6fd392;
+  --c-juste-fond: #16331f;
+  --c-faux: #e85a72;
+  --c-faux-fond: #391b22;
+  --c-danger: #ff453a;
+
+  /* Verre : barre basse et feuilles uniquement, jamais les cartes. */
+  --verre-fond: rgba(28, 28, 30, 0.78);
+  --verre-trait: rgba(255, 255, 255, 0.14);
+  --verre-flou: blur(32px) saturate(185%);
+  --verre-ombre: 0 10px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --verre-voile: rgba(0, 0, 0, 0.4);
+
+  /* Rythme et rayons. */
+  --pas: 4px;
+  --r-corps: 17px;
+  --r-interligne: 1.55;
+  --r-titre: 34px;
+  --r-titre-2: 22px;
+  --r-ui: 15px;
+  --r-champ: 16px;            /* en deçà, iOS zoome sur le champ */
+  --r-micro: 0.7em;
+  --rayon: 10px;
+  --cible-min: 44px;          /* cible tactile minimale */
+
+  /* Lecture (Réglages › Apparence, repris de Philo) : défauts du code, que les réglages
+     n'écrivent sur :root que s'ils en diffèrent. 1rem suit la taille dynamique d'iOS. */
+  --lecture-corps: max(16px, 1rem);
+  --lecture-interligne: 1.5;
+  --lecture-largeur: 28em;
+  --lecture-marge: 12px;
+  --justifier: left;
+  --lecture-cesure: manual;     /* auto seulement en justifié, posé par js/reglages.js */
+
+  /* Focus dessiné. */
+  --focus-anneau: 0 0 0 2px var(--c-mauve);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root { --verre-fond: #1c1c1e; --verre-flou: none; }
+}

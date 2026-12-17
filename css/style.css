@@ -1,0 +1,84 @@
+/* Feuille de style : jetons de design dans css/tokens.css. Sombre par défaut. */
+:root {
+  --fond: var(--c-fond);
+  --surface: var(--c-fond-2);
+  --texte: var(--c-texte);
+  --discret: var(--c-texte-2);
+  --accent: var(--c-mauve);
+  --bord: var(--c-trait);
+  --police: Helvetica, Arial, sans-serif; /* interface fixe : le réglage Police n'agit que sur .lecture */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--fond); color: var(--texte); font: var(--r-corps)/var(--r-interligne) var(--police); }
+body { min-height: 100dvh; padding: env(safe-area-inset-top) 0 calc(96px + env(safe-area-inset-bottom)); }
+main { max-width: 680px; margin: 0 auto; padding: 16px; }
+h1 { font-family: var(--font-titre); font-size: var(--r-titre); font-weight: 700; margin: 8px 0 12px; }
+h2 { font-family: var(--font-titre); font-size: var(--r-titre-2); margin: 24px 0 8px; }
+/* Titres de fiche : Georgia fixe (--font-article), indépendants du réglage Police. */
+.titre-fiche, .sous-titre, .lecture h3 { font-family: var(--font-article); }
+.sous-titre { font-size: 16px; font-style: italic; margin: -8px 0 16px; opacity: 0.8; }
+h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin: 0 0 6px; }
+.discret { color: var(--discret); font-size: var(--r-ui); }
+.carte-bloc { background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon); padding: 14px; margin-bottom: 12px; }
+.entete { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.entete .actions { display: flex; align-items: center; gap: 8px; }
+.engrenage { min-width: var(--cible-min); min-height: var(--cible-min); display: inline-flex; align-items: center; justify-content: center; }
+.engrenage img { width: 24px; height: 24px; }
+.liste a { display: flex; justify-content: space-between; min-height: var(--cible-min); align-items: center; padding: 12px 0; border-bottom: 1px solid var(--bord); color: var(--texte); text-decoration: none; }
+.liste a span:last-child { color: var(--discret); font-size: 14px; }
+.famille-titre { margin-top: 24px; }
+.illustration { width: 100%; max-width: 320px; display: block; margin: 0 auto 16px; border-radius: 8px; background: var(--surface); aspect-ratio: 5 / 9; object-fit: contain; }
+.couches { display: grid; gap: 12px; }
+/* Colonne de lecture : tous les jetons --lecture-* et --justifier sont lus ici (Réglages › Apparence). */
+.lecture { max-width: var(--lecture-largeur); margin: 0 auto; padding: 0 var(--lecture-marge); font-family: var(--font-corps); font-size: var(--lecture-corps); line-height: var(--lecture-interligne); text-align: var(--justifier); -webkit-hyphens: var(--lecture-cesure); hyphens: var(--lecture-cesure); }
+.couches.lecture { width: 100%; box-sizing: border-box; }
+/* Épreuve : carte centrée, jamais plein écran ; consigne sur une ligne ; boutons d'action. */
+.epreuve { display: grid; justify-items: center; gap: 24px; margin-top: 24px; }
+.epreuve-carte { display: block; max-height: 42vh; max-width: 220px; width: auto; height: auto; border-radius: 8px; background: var(--surface); object-fit: contain; }
+.epreuve-consigne { margin: 0; width: 100%; max-width: 320px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.epreuve button { width: 100%; max-width: 320px; height: 52px; padding: 0 16px; border-radius: 12px; background: var(--c-action); color: var(--c-sur-action); border-color: var(--c-action); }
+.epreuve-progression { display: grid; gap: 4px; width: 100%; max-width: 320px; text-align: center; }
+.epreuve-progression progress { width: 100%; height: 4px; appearance: none; -webkit-appearance: none; border: 0; background: var(--c-fond-3); border-radius: 2px; overflow: hidden; }
+.epreuve-progression progress::-webkit-progress-bar { background: var(--c-fond-3); }
+.epreuve-progression progress::-webkit-progress-value { background: var(--c-action); }
+.epreuve-progression progress::-moz-progress-bar { background: var(--c-action); }
+.couche p { margin: 0 0 8px; }
+.couche ul { margin: 0 0 8px; padding-left: 18px; }
+/* Réglages : liste groupée iOS, une ligne par réglage, valeur courante à droite, puces de choix. */
+.rg-groupe { background: var(--surface); border-radius: var(--rayon); }
+.rg-ligne { padding: 10px 12px; }
+.rg-ligne + .rg-ligne { border-top: 1px solid var(--bord); }
+.rg-tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 32px; }
+.rg-libelle { font-family: var(--font-ui); font-size: var(--r-ui); }
+.rg-valeur { color: var(--discret); font-family: var(--font-ui); font-size: 13px; text-align: right; }
+.rg-choix { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.rg-choix button { min-height: 36px; padding: 6px 12px; border-radius: 999px; background: var(--c-fond-3); color: var(--texte); border: 0; font-size: var(--r-ui); }
+.rg-choix button[aria-pressed="true"] { background: var(--c-action); color: var(--c-sur-action); }
+.rg-bascule { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; min-height: 32px; padding: 0; border: 0; background: transparent; color: var(--texte); text-align: left; }
+.rg-bascule .rg-tete { flex: 1; }
+.rg-interrupteur { flex: none; width: 51px; height: 31px; border-radius: 16px; background: var(--c-fond-3); position: relative; }
+.rg-interrupteur::after { content: ''; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; transition: transform .15s; }
+.rg-bascule[aria-checked="true"] .rg-interrupteur { background: var(--c-action); }
+.rg-bascule[aria-checked="true"] .rg-interrupteur::after { transform: translateX(20px); }
+.rg-note { margin: 6px 0 0; color: var(--c-texte-3); font-family: var(--font-ui); font-size: 13px; line-height: 1.45; }
+.rg-apercu { margin-top: 12px; padding-top: 12px; padding-bottom: 12px; background: var(--surface); border-radius: var(--rayon); }
+@media (prefers-reduced-motion: reduce) { .rg-interrupteur::after { transition: none; } }
+form.deverrouillage { display: grid; gap: 12px; margin-top: 30vh; }
+form.deverrouillage label { display: flex; align-items: center; gap: 10px; min-height: var(--cible-min); color: var(--discret); font-size: var(--r-ui); }
+input[type="checkbox"] { width: 22px; height: 22px; padding: 0; margin: 0; accent-color: var(--c-action); flex: none; }
+.apprendre-form { display: grid; gap: 16px; margin-top: 16px; }
+.apprendre-form label { display: grid; gap: 6px; color: var(--discret); font-size: var(--r-ui); }
+textarea { font: inherit; font-size: var(--r-champ); padding: 12px; border-radius: var(--rayon); border: 1px solid var(--bord); background: var(--surface); color: var(--texte); width: 100%; resize: vertical; }
+textarea:focus-visible { outline: none; box-shadow: var(--focus-anneau); }
+.bouton { display: inline-block; text-decoration: none; text-align: center; }
+input, select { font: inherit; font-size: var(--r-champ); padding: 12px; border-radius: var(--rayon); border: 1px solid var(--bord); background: var(--surface); color: var(--texte); width: 100%; }
+input:focus-visible, button:focus-visible, a:focus-visible { outline: none; box-shadow: var(--focus-anneau); }
+button, .bouton { font: inherit; min-height: var(--cible-min); padding: 12px 16px; border-radius: var(--rayon); border: 1px solid var(--c-action); background: var(--c-action); color: var(--c-sur-action); cursor: pointer; }
+button.secondaire { background: transparent; color: var(--c-mauve); border-color: var(--bord); }
+.nav { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); display: flex; justify-content: space-around; padding: 6px; z-index: 10;
+  background: var(--verre-fond); -webkit-backdrop-filter: var(--verre-flou); backdrop-filter: var(--verre-flou);
+  border: 1px solid var(--verre-trait); border-radius: 22px; box-shadow: var(--verre-ombre); }
+.nav a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: var(--cible-min); color: var(--c-texte-2); text-decoration: none; font-size: 12px; }
+.nav[hidden] { display: none; } /* l'attribut hidden doit l'emporter sur display: flex : aucun onglet tant que l'app est verrouillée */
+.nav a img { width: 24px; height: 24px; }
+.nav a[aria-current="page"] { color: var(--c-mauve); }

@@ -1,0 +1,743 @@
+{
+  "schema_version": "1.0.0",
+  "note": "Structure seule. Aucun texte d'auteur ici : les interprétations sont dans source-privee/ et chiffrées dans dist/.",
+  "series": [
+    {
+      "cle": "epee",
+      "nom": "Épée"
+    },
+    {
+      "cle": "coupe",
+      "nom": "Coupe"
+    },
+    {
+      "cle": "deniers",
+      "nom": "Deniers"
+    },
+    {
+      "cle": "baton",
+      "nom": "Bâton"
+    }
+  ],
+  "cartes": [
+    {
+      "id": "maj-00",
+      "famille": "mat",
+      "nombre_romain": null,
+      "nombre": null,
+      "serie": null,
+      "ordre": 0,
+      "nom": "Le Mat"
+    },
+    {
+      "id": "maj-01",
+      "famille": "majeur",
+      "nombre_romain": "I",
+      "nombre": 1,
+      "serie": null,
+      "ordre": 1,
+      "nom": "Le Bateleur"
+    },
+    {
+      "id": "maj-02",
+      "famille": "majeur",
+      "nombre_romain": "II",
+      "nombre": 2,
+      "serie": null,
+      "ordre": 2,
+      "nom": "La Papesse"
+    },
+    {
+      "id": "maj-03",
+      "famille": "majeur",
+      "nombre_romain": "III",
+      "nombre": 3,
+      "serie": null,
+      "ordre": 3,
+      "nom": "L'Impératrice"
+    },
+    {
+      "id": "maj-04",
+      "famille": "majeur",
+      "nombre_romain": "IIII",
+      "nombre": 4,
+      "serie": null,
+      "ordre": 4,
+      "nom": "L'Empereur"
+    },
+    {
+      "id": "maj-05",
+      "famille": "majeur",
+      "nombre_romain": "V",
+      "nombre": 5,
+      "serie": null,
+      "ordre": 5,
+      "nom": "Le Pape"
+    },
+    {
+      "id": "maj-06",
+      "famille": "majeur",
+      "nombre_romain": "VI",
+      "nombre": 6,
+      "serie": null,
+      "ordre": 6,
+      "nom": "L'Amoureux"
+    },
+    {
+      "id": "maj-07",
+      "famille": "majeur",
+      "nombre_romain": "VII",
+      "nombre": 7,
+      "serie": null,
+      "ordre": 7,
+      "nom": "Le Chariot"
+    },
+    {
+      "id": "maj-08",
+      "famille": "majeur",
+      "nombre_romain": "VIII",
+      "nombre": 8,
+      "serie": null,
+      "ordre": 8,
+      "nom": "La Justice"
+    },
+    {
+      "id": "maj-09",
+      "famille": "majeur",
+      "nombre_romain": "VIIII",
+      "nombre": 9,
+      "serie": null,
+      "ordre": 9,
+      "nom": "L'Hermite"
+    },
+    {
+      "id": "maj-10",
+      "famille": "majeur",
+      "nombre_romain": "X",
+      "nombre": 10,
+      "serie": null,
+      "ordre": 10,
+      "nom": "La Roue de Fortune"
+    },
+    {
+      "id": "maj-11",
+      "famille": "majeur",
+      "nombre_romain": "XI",
+      "nombre": 11,
+      "serie": null,
+      "ordre": 11,
+      "nom": "La Force"
+    },
+    {
+      "id": "maj-12",
+      "famille": "majeur",
+      "nombre_romain": "XII",
+      "nombre": 12,
+      "serie": null,
+      "ordre": 12,
+      "nom": "Le Pendu"
+    },
+    {
+      "id": "maj-13",
+      "famille": "majeur",
+      "nombre_romain": "XIII",
+      "nombre": 13,
+      "serie": null,
+      "ordre": 13,
+      "nom": "L'Arcane sans nom",
+      "sous_titre": "La Mort"
+    },
+    {
+      "id": "maj-14",
+      "famille": "majeur",
+      "nombre_romain": "XIIII",
+      "nombre": 14,
+      "serie": null,
+      "ordre": 14,
+      "nom": "Tempérance"
+    },
+    {
+      "id": "maj-15",
+      "famille": "majeur",
+      "nombre_romain": "XV",
+      "nombre": 15,
+      "serie": null,
+      "ordre": 15,
+      "nom": "Le Diable"
+    },
+    {
+      "id": "maj-16",
+      "famille": "majeur",
+      "nombre_romain": "XVI",
+      "nombre": 16,
+      "serie": null,
+      "ordre": 16,
+      "nom": "La Maison Dieu"
+    },
+    {
+      "id": "maj-17",
+      "famille": "majeur",
+      "nombre_romain": "XVII",
+      "nombre": 17,
+      "serie": null,
+      "ordre": 17,
+      "nom": "L'Étoile"
+    },
+    {
+      "id": "maj-18",
+      "famille": "majeur",
+      "nombre_romain": "XVIII",
+      "nombre": 18,
+      "serie": null,
+      "ordre": 18,
+      "nom": "La Lune"
+    },
+    {
+      "id": "maj-19",
+      "famille": "majeur",
+      "nombre_romain": "XVIIII",
+      "nombre": 19,
+      "serie": null,
+      "ordre": 19,
+      "nom": "Le Soleil"
+    },
+    {
+      "id": "maj-20",
+      "famille": "majeur",
+      "nombre_romain": "XX",
+      "nombre": 20,
+      "serie": null,
+      "ordre": 20,
+      "nom": "Le Jugement"
+    },
+    {
+      "id": "maj-21",
+      "famille": "majeur",
+      "nombre_romain": "XXI",
+      "nombre": 21,
+      "serie": null,
+      "ordre": 21,
+      "nom": "Le Monde"
+    },
+    {
+      "id": "min-epee-01",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 1,
+      "serie": "epee",
+      "ordre": 22,
+      "nom": "As de Épée"
+    },
+    {
+      "id": "min-epee-02",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 2,
+      "serie": "epee",
+      "ordre": 23,
+      "nom": "Deux de Épée"
+    },
+    {
+      "id": "min-epee-03",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 3,
+      "serie": "epee",
+      "ordre": 24,
+      "nom": "Trois de Épée"
+    },
+    {
+      "id": "min-epee-04",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 4,
+      "serie": "epee",
+      "ordre": 25,
+      "nom": "Quatre de Épée"
+    },
+    {
+      "id": "min-epee-05",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 5,
+      "serie": "epee",
+      "ordre": 26,
+      "nom": "Cinq de Épée"
+    },
+    {
+      "id": "min-epee-06",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 6,
+      "serie": "epee",
+      "ordre": 27,
+      "nom": "Six de Épée"
+    },
+    {
+      "id": "min-epee-07",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 7,
+      "serie": "epee",
+      "ordre": 28,
+      "nom": "Sept de Épée"
+    },
+    {
+      "id": "min-epee-08",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 8,
+      "serie": "epee",
+      "ordre": 29,
+      "nom": "Huit de Épée"
+    },
+    {
+      "id": "min-epee-09",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 9,
+      "serie": "epee",
+      "ordre": 30,
+      "nom": "Neuf de Épée"
+    },
+    {
+      "id": "min-epee-10",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 10,
+      "serie": "epee",
+      "ordre": 31,
+      "nom": "Dix de Épée"
+    },
+    {
+      "id": "hon-epee-valet",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 1,
+      "serie": "epee",
+      "ordre": 32,
+      "nom": "Valet de Épée"
+    },
+    {
+      "id": "hon-epee-reine",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 2,
+      "serie": "epee",
+      "ordre": 33,
+      "nom": "Reine de Épée"
+    },
+    {
+      "id": "hon-epee-roi",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 3,
+      "serie": "epee",
+      "ordre": 34,
+      "nom": "Roi de Épée"
+    },
+    {
+      "id": "hon-epee-cavalier",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 4,
+      "serie": "epee",
+      "ordre": 35,
+      "nom": "Cavalier de Épée"
+    },
+    {
+      "id": "min-coupe-01",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 1,
+      "serie": "coupe",
+      "ordre": 36,
+      "nom": "As de Coupe"
+    },
+    {
+      "id": "min-coupe-02",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 2,
+      "serie": "coupe",
+      "ordre": 37,
+      "nom": "Deux de Coupe"
+    },
+    {
+      "id": "min-coupe-03",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 3,
+      "serie": "coupe",
+      "ordre": 38,
+      "nom": "Trois de Coupe"
+    },
+    {
+      "id": "min-coupe-04",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 4,
+      "serie": "coupe",
+      "ordre": 39,
+      "nom": "Quatre de Coupe"
+    },
+    {
+      "id": "min-coupe-05",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 5,
+      "serie": "coupe",
+      "ordre": 40,
+      "nom": "Cinq de Coupe"
+    },
+    {
+      "id": "min-coupe-06",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 6,
+      "serie": "coupe",
+      "ordre": 41,
+      "nom": "Six de Coupe"
+    },
+    {
+      "id": "min-coupe-07",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 7,
+      "serie": "coupe",
+      "ordre": 42,
+      "nom": "Sept de Coupe"
+    },
+    {
+      "id": "min-coupe-08",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 8,
+      "serie": "coupe",
+      "ordre": 43,
+      "nom": "Huit de Coupe"
+    },
+    {
+      "id": "min-coupe-09",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 9,
+      "serie": "coupe",
+      "ordre": 44,
+      "nom": "Neuf de Coupe"
+    },
+    {
+      "id": "min-coupe-10",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 10,
+      "serie": "coupe",
+      "ordre": 45,
+      "nom": "Dix de Coupe"
+    },
+    {
+      "id": "hon-coupe-valet",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 1,
+      "serie": "coupe",
+      "ordre": 46,
+      "nom": "Valet de Coupe"
+    },
+    {
+      "id": "hon-coupe-reine",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 2,
+      "serie": "coupe",
+      "ordre": 47,
+      "nom": "Reine de Coupe"
+    },
+    {
+      "id": "hon-coupe-roi",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 3,
+      "serie": "coupe",
+      "ordre": 48,
+      "nom": "Roi de Coupe"
+    },
+    {
+      "id": "hon-coupe-cavalier",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 4,
+      "serie": "coupe",
+      "ordre": 49,
+      "nom": "Cavalier de Coupe"
+    },
+    {
+      "id": "min-deniers-01",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 1,
+      "serie": "deniers",
+      "ordre": 50,
+      "nom": "As de Deniers"
+    },
+    {
+      "id": "min-deniers-02",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 2,
+      "serie": "deniers",
+      "ordre": 51,
+      "nom": "Deux de Deniers"
+    },
+    {
+      "id": "min-deniers-03",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 3,
+      "serie": "deniers",
+      "ordre": 52,
+      "nom": "Trois de Deniers"
+    },
+    {
+      "id": "min-deniers-04",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 4,
+      "serie": "deniers",
+      "ordre": 53,
+      "nom": "Quatre de Deniers"
+    },
+    {
+      "id": "min-deniers-05",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 5,
+      "serie": "deniers",
+      "ordre": 54,
+      "nom": "Cinq de Deniers"
+    },
+    {
+      "id": "min-deniers-06",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 6,
+      "serie": "deniers",
+      "ordre": 55,
+      "nom": "Six de Deniers"
+    },
+    {
+      "id": "min-deniers-07",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 7,
+      "serie": "deniers",
+      "ordre": 56,
+      "nom": "Sept de Deniers"
+    },
+    {
+      "id": "min-deniers-08",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 8,
+      "serie": "deniers",
+      "ordre": 57,
+      "nom": "Huit de Deniers"
+    },
+    {
+      "id": "min-deniers-09",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 9,
+      "serie": "deniers",
+      "ordre": 58,
+      "nom": "Neuf de Deniers"
+    },
+    {
+      "id": "min-deniers-10",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 10,
+      "serie": "deniers",
+      "ordre": 59,
+      "nom": "Dix de Deniers"
+    },
+    {
+      "id": "hon-deniers-valet",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 1,
+      "serie": "deniers",
+      "ordre": 60,
+      "nom": "Valet de Deniers"
+    },
+    {
+      "id": "hon-deniers-reine",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 2,
+      "serie": "deniers",
+      "ordre": 61,
+      "nom": "Reine de Deniers"
+    },
+    {
+      "id": "hon-deniers-roi",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 3,
+      "serie": "deniers",
+      "ordre": 62,
+      "nom": "Roi de Deniers"
+    },
+    {
+      "id": "hon-deniers-cavalier",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 4,
+      "serie": "deniers",
+      "ordre": 63,
+      "nom": "Cavalier de Deniers"
+    },
+    {
+      "id": "min-baton-01",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 1,
+      "serie": "baton",
+      "ordre": 64,
+      "nom": "As de Bâton"
+    },
+    {
+      "id": "min-baton-02",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 2,
+      "serie": "baton",
+      "ordre": 65,
+      "nom": "Deux de Bâton"
+    },
+    {
+      "id": "min-baton-03",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 3,
+      "serie": "baton",
+      "ordre": 66,
+      "nom": "Trois de Bâton"
+    },
+    {
+      "id": "min-baton-04",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 4,
+      "serie": "baton",
+      "ordre": 67,
+      "nom": "Quatre de Bâton"
+    },
+    {
+      "id": "min-baton-05",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 5,
+      "serie": "baton",
+      "ordre": 68,
+      "nom": "Cinq de Bâton"
+    },
+    {
+      "id": "min-baton-06",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 6,
+      "serie": "baton",
+      "ordre": 69,
+      "nom": "Six de Bâton"
+    },
+    {
+      "id": "min-baton-07",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 7,
+      "serie": "baton",
+      "ordre": 70,
+      "nom": "Sept de Bâton"
+    },
+    {
+      "id": "min-baton-08",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 8,
+      "serie": "baton",
+      "ordre": 71,
+      "nom": "Huit de Bâton"
+    },
+    {
+      "id": "min-baton-09",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 9,
+      "serie": "baton",
+      "ordre": 72,
+      "nom": "Neuf de Bâton"
+    },
+    {
+      "id": "min-baton-10",
+      "famille": "mineur",
+      "nombre_romain": null,
+      "nombre": 10,
+      "serie": "baton",
+      "ordre": 73,
+      "nom": "Dix de Bâton"
+    },
+    {
+      "id": "hon-baton-valet",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 1,
+      "serie": "baton",
+      "ordre": 74,
+      "nom": "Valet de Bâton"
+    },
+    {
+      "id": "hon-baton-reine",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 2,
+      "serie": "baton",
+      "ordre": 75,
+      "nom": "Reine de Bâton"
+    },
+    {
+      "id": "hon-baton-roi",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 3,
+      "serie": "baton",
+      "ordre": 76,
+      "nom": "Roi de Bâton"
+    },
+    {
+      "id": "hon-baton-cavalier",
+      "famille": "honneur",
+      "nombre_romain": null,
+      "nombre": null,
+      "rang_honneur": 4,
+      "serie": "baton",
+      "ordre": 77,
+      "nom": "Cavalier de Bâton"
+    }
+  ]
+}
