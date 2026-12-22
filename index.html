@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Comportement natif repris de Philo (SPEC §5 bis) : contenu sous la barre
+         d'état, pas de zoom de page web. L'app est toujours sombre. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1c1c1e" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Tarot" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="apple-touch-icon" href="icone-180.png" />
+    <title>Tarot de Marseille</title>
+    <style>
+      /* Fond posé avant tout rendu : aucun flash au lancement. */
+      html, body { background: #1c1c1e; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-IhorTHRl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DVAL-Mpw.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
